@@ -31,7 +31,7 @@ An advanced FUE hair transplant offers several advantages:
 * Long-lasting, natural-looking results<br>
 When combined with the long hair technique, advanced FUE hair transplant methods provide patients with an effective solution that prioritizes both aesthetics and comfort.
 ### What to Expect During Recovery
-Recovery following a long hair transplant is generally smooth when post-operative instructions are followed.
+Recovery following a long hair transplant is generally smooth when post-operative instructions are followed.<br>
 **First Week**
 * Mild redness or swelling may occur. 
 * Tiny scabs form around transplanted follicles. 
