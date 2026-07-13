@@ -9,7 +9,7 @@ A long hair transplant is ideal for people who:
 * Want a discreet hair restoration procedure. 
 * Have mild to moderate hair loss. 
 * Need minimal interruption to their professional or social life. 
-* Desire immediate visual coverage after the procedure.</br>
+* Desire immediate visual coverage after the procedure.<br>
 During a consultation, your surgeon will assess your scalp, hair density, donor area, and overall hair loss pattern to determine if this technique is suitable for you.
 ### Advantages of a Long Hair Transplant
 **Natural Appearance Throughout Recovery**
@@ -28,20 +28,20 @@ An advanced FUE hair transplant offers several advantages:
 * Faster recovery compared to older techniques 
 * Natural hairline design 
 * High graft survival rate 
-* Long-lasting, natural-looking results</br>
+* Long-lasting, natural-looking results<br>
 When combined with the long hair technique, advanced FUE hair transplant methods provide patients with an effective solution that prioritizes both aesthetics and comfort.
 ### What to Expect During Recovery
 Recovery following a long hair transplant is generally smooth when post-operative instructions are followed.
 **First Week**
 * Mild redness or swelling may occur. 
 * Tiny scabs form around transplanted follicles. 
-* Gentle hair care is recommended.</br>
+* Gentle hair care is recommended.<br>
 **Two to Four Weeks**
 * Some transplanted hairs may temporarily shed, which is a normal part of the hair growth cycle. 
-* The transplanted follicles remain healthy beneath the scalp.</br>
+* The transplanted follicles remain healthy beneath the scalp.<br>
 **Three to Six Months**
 * New hair gradually begins to grow. 
-* Hair density continues to improve.</br>
+* Hair density continues to improve.<br>
 **Nine to Twelve Months**
 * Final results become more visible as the transplanted hair matures and blends naturally with existing hair.</br>
 Patience is essential, as hair growth occurs gradually over several months.
